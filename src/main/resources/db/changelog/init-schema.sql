@@ -1,0 +1,1190 @@
+-- -- DROP SCHEMA public;
+--
+--
+--
+-- -- DROP SEQUENCE public.account_account_id_seq;
+--
+-- CREATE SEQUENCE public.account_account_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.address_details_id_seq;
+--
+-- CREATE SEQUENCE public.address_details_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.audit_log_id_seq;
+--
+-- CREATE SEQUENCE public.audit_log_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.batch_id_seq;
+--
+-- CREATE SEQUENCE public.batch_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.billing_address_id_seq;
+--
+-- CREATE SEQUENCE public.billing_address_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.bulk_product_id_seq;
+--
+-- CREATE SEQUENCE public.bulk_product_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.business_licence_id_seq;
+--
+-- CREATE SEQUENCE public.business_licence_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.category_id_seq;
+--
+-- CREATE SEQUENCE public.category_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.dea_certificate_id_seq;
+--
+-- CREATE SEQUENCE public.dea_certificate_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.dosage_id_seq;
+--
+-- CREATE SEQUENCE public.dosage_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.inventory_transaction_id_seq;
+--
+-- CREATE SEQUENCE public.inventory_transaction_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.invoice_id_seq;
+--
+-- CREATE SEQUENCE public.invoice_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.manufacturer_id_seq;
+--
+-- CREATE SEQUENCE public.manufacturer_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.payment_id_seq;
+--
+-- CREATE SEQUENCE public.payment_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.photo_file_id_seq;
+--
+-- CREATE SEQUENCE public.photo_file_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.preffered_supplier_id_seq;
+--
+-- CREATE SEQUENCE public.preffered_supplier_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.product_batch_id_seq;
+--
+-- CREATE SEQUENCE public.product_batch_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.product_lifecycle_event_id_seq;
+--
+-- CREATE SEQUENCE public.product_lifecycle_event_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.product_traceability_id_seq;
+--
+-- CREATE SEQUENCE public.product_traceability_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.products_id_seq;
+--
+-- CREATE SEQUENCE public.products_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.resale_certificate_id_seq;
+--
+-- CREATE SEQUENCE public.resale_certificate_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.reset_password_model_id_seq;
+--
+-- CREATE SEQUENCE public.reset_password_model_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.role_id_seq;
+--
+-- CREATE SEQUENCE public.role_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.sale_order_item_id_seq;
+--
+-- CREATE SEQUENCE public.sale_order_item_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.sales_order_id_seq;
+--
+-- CREATE SEQUENCE public.sales_order_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.shipment_id_seq;
+--
+-- CREATE SEQUENCE public.shipment_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.shipping_address_id_seq;
+--
+-- CREATE SEQUENCE public.shipping_address_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.state_pharmacy_licence_id_seq;
+--
+-- CREATE SEQUENCE public.state_pharmacy_licence_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.sub_categories_id_seq;
+--
+-- CREATE SEQUENCE public.sub_categories_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.terms_term_id_seq;
+--
+-- CREATE SEQUENCE public.terms_term_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.tier_tier_id_seq;
+--
+-- CREATE SEQUENCE public.tier_tier_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.transaction_statement_id_seq;
+--
+-- CREATE SEQUENCE public.transaction_statement_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.users_id_seq;
+--
+-- CREATE SEQUENCE public.users_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.wallet_id_seq;
+--
+-- CREATE SEQUENCE public.wallet_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;
+-- -- DROP SEQUENCE public.warehouse_id_seq;
+--
+-- CREATE SEQUENCE public.warehouse_id_seq
+--     INCREMENT BY 1
+--     MINVALUE 1
+--     MAXVALUE 9223372036854775807
+--     START 1
+-- 	CACHE 1
+-- 	NO CYCLE;-- public.audit_log definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.audit_log;
+--
+-- CREATE TABLE public.audit_log (
+--                                   id bigserial NOT NULL,
+--                                   action_date timestamp(6) NULL,
+--                                   action_type varchar(255) NULL,
+--                                   correlation_id varchar(255) NULL,
+--                                   device_info varchar(255) NULL,
+--                                   entity_id varchar(255) NULL,
+--                                   entity_type varchar(255) NULL,
+--                                   ip_address varchar(255) NULL,
+--                                   reason varchar(255) NULL,
+--                                   request_details varchar(2000) NULL,
+--                                   status varchar(255) NULL,
+--                                   username varchar(2000) NULL,
+--                                   CONSTRAINT audit_log_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.category definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.category;
+--
+-- CREATE TABLE public.category (
+--                                  id bigserial NOT NULL,
+--                                  category_name varchar(255) NULL,
+--                                  CONSTRAINT category_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.databasechangelog definition
+--
+-- -- Drop table
+--
+-- DROP TABLE IF EXISTS public.databasechangelog;
+--
+--
+-- CREATE TABLE public.databasechangelog (
+--                                           id varchar(255) NOT NULL,
+--                                           author varchar(255) NOT NULL,
+--                                           filename varchar(255) NOT NULL,
+--                                           dateexecuted timestamp NOT NULL,
+--                                           orderexecuted int4 NOT NULL,
+--                                           exectype varchar(10) NOT NULL,
+--                                           md5sum varchar(35) NULL,
+--                                           description varchar(255) NULL,
+--                                           "comments" varchar(255) NULL,
+--                                           tag varchar(255) NULL,
+--                                           liquibase varchar(20) NULL,
+--                                           contexts varchar(255) NULL,
+--                                           labels varchar(255) NULL,
+--                                           deployment_id varchar(10) NULL
+-- );
+--
+--
+-- -- public.databasechangeloglock definition
+--
+-- -- Drop table
+--
+-- DROP TABLE IF EXISTS public.databasechangeloglock;
+--
+--
+-- CREATE TABLE public.databasechangeloglock (
+--                                               id int4 NOT NULL,
+--                                               "locked" bool NOT NULL,
+--                                               lockgranted timestamp NULL,
+--                                               lockedby varchar(255) NULL,
+--                                               CONSTRAINT databasechangeloglock_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.dosage definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.dosage;
+--
+-- CREATE TABLE public.dosage (
+--                                id bigserial NOT NULL,
+--                                created_at timestamp(6) NULL,
+--                                created_by varchar(255) NULL,
+--                                updated_at timestamp(6) NULL,
+--                                updated_by varchar(255) NULL,
+--                                dosage_name varchar(255) NULL,
+--                                CONSTRAINT dosage_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.manufacturer definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.manufacturer;
+--
+-- CREATE TABLE public.manufacturer (
+--                                      id bigserial NOT NULL,
+--                                      created_at timestamp(6) NULL,
+--                                      created_by varchar(255) NULL,
+--                                      updated_at timestamp(6) NULL,
+--                                      updated_by varchar(255) NULL,
+--                                      duns_number varchar(255) NULL,
+--                                      "name" varchar(255) NULL,
+--                                      CONSTRAINT manufacturer_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.photo_file definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.photo_file;
+--
+-- CREATE TABLE public.photo_file (
+--                                    id bigserial NOT NULL,
+--                                    created_at timestamp(6) NULL,
+--                                    created_by varchar(255) NULL,
+--                                    updated_at timestamp(6) NULL,
+--                                    updated_by varchar(255) NULL,
+--                                    file_name varchar(255) NULL,
+--                                    file_size int8 NULL,
+--                                    file_type varchar(255) NULL,
+--                                    photo_path varchar(255) NULL,
+--                                    CONSTRAINT photo_file_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.tier definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.tier;
+--
+-- CREATE TABLE public.tier (
+--                              tier_id bigserial NOT NULL,
+--                              created_at timestamp(6) NULL,
+--                              created_by varchar(255) NULL,
+--                              updated_at timestamp(6) NULL,
+--                              updated_by varchar(255) NULL,
+--                              percentage_tier float8 NOT NULL,
+--                              tier_type varchar(255) NULL,
+--                              CONSTRAINT tier_pkey PRIMARY KEY (tier_id)
+-- );
+--
+--
+-- -- public.users definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.users;
+--
+-- CREATE TABLE public.users (
+--                               id bigserial NOT NULL,
+--                               created_at timestamp(6) NULL,
+--                               created_by varchar(255) NULL,
+--                               updated_at timestamp(6) NULL,
+--                               updated_by varchar(255) NULL,
+--                               current_token varchar(255) NULL,
+--                               email varchar(255) NULL,
+--                               "password" varchar(255) NULL,
+--                               CONSTRAINT users_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.warehouse definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.warehouse;
+--
+-- CREATE TABLE public.warehouse (
+--                                   id bigserial NOT NULL,
+--                                   created_at timestamp(6) NULL,
+--                                   created_by varchar(255) NULL,
+--                                   updated_at timestamp(6) NULL,
+--                                   updated_by varchar(255) NULL,
+--                                   duns_number varchar(255) NULL,
+--                                   "location" varchar(255) NULL,
+--                                   "name" varchar(1000) NULL,
+--                                   CONSTRAINT warehouse_pkey PRIMARY KEY (id)
+-- );
+--
+--
+-- -- public.account definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.account;
+--
+-- CREATE TABLE public.account (
+--                                 account_id bigserial NOT NULL,
+--                                 state_licence_jurisdiction varchar(255) NULL,
+--                                 account_type varchar(255) NOT NULL,
+--                                 business_info varchar(255) NULL,
+--                                 business_licence_expiration_date date NULL,
+--                                 business_licence_number varchar(255) NULL,
+--                                 business_name varchar(255) NULL,
+--                                 dea_number varchar(255) NULL,
+--                                 fax_number varchar(255) NULL,
+--                                 federal_taxid varchar(255) NULL,
+--                                 is_account_status bool NULL,
+--                                 phone_number varchar(255) NULL,
+--                                 primary_contact_name varchar(255) NULL,
+--                                 registration_date date NOT NULL,
+--                                 state_pharmacy_license_number varchar(255) NULL,
+--                                 tier_id int8 NULL,
+--                                 user_id int8 NULL,
+--                                 created_at timestamp(6) NULL,
+--                                 created_by varchar(255) NULL,
+--                                 updated_at timestamp(6) NULL,
+--                                 updated_by varchar(255) NULL,
+--                                 CONSTRAINT account_pkey PRIMARY KEY (account_id),
+--                                 CONSTRAINT uk_h6dr47em6vg85yuwt4e2roca4 UNIQUE (user_id),
+--                                 CONSTRAINT fkra7xoi9wtlcq07tmoxxe5jrh4 FOREIGN KEY (user_id) REFERENCES public.users(id),
+--                                 CONSTRAINT fkrmh3vvmt31vm8fv98e5uhqlsf FOREIGN KEY (tier_id) REFERENCES public.tier(tier_id)
+-- );
+--
+--
+-- -- public.address_details definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.address_details;
+--
+-- CREATE TABLE public.address_details (
+--                                         id bigserial NOT NULL,
+--                                         created_at timestamp(6) NULL,
+--                                         created_by varchar(255) NULL,
+--                                         updated_at timestamp(6) NULL,
+--                                         updated_by varchar(255) NULL,
+--                                         address_line1 varchar(255) NULL,
+--                                         address_line2 varchar(255) NULL,
+--                                         city varchar(255) NULL,
+--                                         state varchar(255) NULL,
+--                                         zip_code varchar(255) NULL,
+--                                         account_id int8 NULL,
+--                                         CONSTRAINT address_details_pkey PRIMARY KEY (id),
+--                                         CONSTRAINT fk23739o857ipiwpv25jnaq5k4c FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.billing_address definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.billing_address;
+--
+-- CREATE TABLE public.billing_address (
+--                                         id bigserial NOT NULL,
+--                                         created_at timestamp(6) NULL,
+--                                         created_by varchar(255) NULL,
+--                                         updated_at timestamp(6) NULL,
+--                                         updated_by varchar(255) NULL,
+--                                         address_line1 varchar(255) NULL,
+--                                         address_line2 varchar(255) NULL,
+--                                         city varchar(255) NULL,
+--                                         state varchar(255) NULL,
+--                                         zip_code varchar(255) NULL,
+--                                         account_id int8 NULL,
+--                                         CONSTRAINT billing_address_pkey PRIMARY KEY (id),
+--                                         CONSTRAINT uk_r08fhiwjfhavvuo976yh2tndb UNIQUE (account_id),
+--                                         CONSTRAINT fk5j0mtkaon93icuwlqbvlcsk8e FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.bulk_product definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.bulk_product;
+--
+-- CREATE TABLE public.bulk_product (
+--                                      id bigserial NOT NULL,
+--                                      frequency varchar(255) NULL,
+--                                      item_name varchar(255) NULL,
+--                                      ndc_number varchar(255) NULL,
+--                                      notes varchar(2000) NULL,
+--                                      proposed_unit_price float8 NULL,
+--                                      quantity varchar(255) NULL,
+--                                      required_by timestamp(6) NULL,
+--                                      responded_at timestamp(6) NULL,
+--                                      seller_note varchar(2000) NULL,
+--                                      status varchar(255) NULL,
+--                                      strength varchar(255) NULL,
+--                                      account_id int8 NULL,
+--                                      CONSTRAINT bulk_product_pkey PRIMARY KEY (id),
+--                                      CONSTRAINT bulk_product_status_check CHECK (((status)::text = ANY ((ARRAY['Pending'::character varying, 'Success'::character varying, 'failed'::character varying])::text[]))),
+-- 	CONSTRAINT fkoyiq8iy3qlv4v2vnov3wfi8mb FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.business_licence definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.business_licence;
+--
+-- CREATE TABLE public.business_licence (
+--                                          id bigserial NOT NULL,
+--                                          account_id int8 NULL,
+--                                          photo_file_id int8 NULL,
+--                                          CONSTRAINT business_licence_pkey PRIMARY KEY (id),
+--                                          CONSTRAINT uk_8ktvrywjsev97rutwrprfhi0k UNIQUE (account_id),
+--                                          CONSTRAINT uk_qj3b7frc4axn5fvvhi9b9vgag UNIQUE (photo_file_id),
+--                                          CONSTRAINT fk9dn8878whdaw82qkdf7n94k3c FOREIGN KEY (account_id) REFERENCES public.account(account_id),
+--                                          CONSTRAINT fkfvaibkxtwbar4oo5erq1sjjrn FOREIGN KEY (photo_file_id) REFERENCES public.photo_file(id)
+-- );
+--
+--
+-- -- public.dea_certificate definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.dea_certificate;
+--
+-- CREATE TABLE public.dea_certificate (
+--                                         id bigserial NOT NULL,
+--                                         account_id int8 NULL,
+--                                         photo_file_id int8 NULL,
+--                                         CONSTRAINT dea_certificate_pkey PRIMARY KEY (id),
+--                                         CONSTRAINT uk_7pos5irrk6k24o1rkcqxpvh3k UNIQUE (account_id),
+--                                         CONSTRAINT uk_gumohctf6hrgsi7w0q2eorml4 UNIQUE (photo_file_id),
+--                                         CONSTRAINT fka3okmk6l9gahp42ue77gccu0o FOREIGN KEY (photo_file_id) REFERENCES public.photo_file(id),
+--                                         CONSTRAINT fkjhwwcu6a2fnhd0g6y81urjr54 FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.preffered_supplier definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.preffered_supplier;
+--
+-- CREATE TABLE public.preffered_supplier (
+--                                            id bigserial NOT NULL,
+--                                            created_at timestamp(6) NULL,
+--                                            created_by varchar(255) NULL,
+--                                            updated_at timestamp(6) NULL,
+--                                            updated_by varchar(255) NULL,
+--                                            account_id int8 NULL,
+--                                            email varchar(255) NULL,
+--                                            CONSTRAINT preffered_supplier_pkey PRIMARY KEY (id),
+--                                            CONSTRAINT uk_fbrl9p3s5bwn17am8it8qih4s UNIQUE (account_id),
+--                                            CONSTRAINT fk6enbl7mymvnnq5rjdt7xrxuk2 FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.preffered_supplier_warehouses definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.preffered_supplier_warehouses;
+--
+-- CREATE TABLE public.preffered_supplier_warehouses (
+--                                                       preffered_supplier_id int8 NOT NULL,
+--                                                       warehouses_id int8 NOT NULL,
+--                                                       CONSTRAINT uk_lxc4n24avdpd0rc1fkxr9btxc UNIQUE (warehouses_id),
+--                                                       CONSTRAINT fk7tspvog1dsri5havw3tw6xec8 FOREIGN KEY (preffered_supplier_id) REFERENCES public.preffered_supplier(id),
+--                                                       CONSTRAINT fkr0c6vxt100c9yy6e893ejoijr FOREIGN KEY (warehouses_id) REFERENCES public.warehouse(id)
+-- );
+--
+--
+-- -- public.prefferedsupplier_id definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.prefferedsupplier_id;
+--
+-- CREATE TABLE public.prefferedsupplier_id (
+--                                              preffered_suppliers_id int8 NULL,
+--                                              id int8 NOT NULL,
+--                                              CONSTRAINT prefferedsupplier_id_pkey PRIMARY KEY (id),
+--                                              CONSTRAINT fk5u7f91qaxq4o3xp2wwj49v813 FOREIGN KEY (preffered_suppliers_id) REFERENCES public.preffered_supplier(id),
+--                                              CONSTRAINT fksrrn80a5h0bkk8dkx22ih89ao FOREIGN KEY (id) REFERENCES public.warehouse(id)
+-- );
+--
+--
+-- -- public.resale_certificate definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.resale_certificate;
+--
+-- CREATE TABLE public.resale_certificate (
+--                                            id bigserial NOT NULL,
+--                                            account_id int8 NULL,
+--                                            photo_file_id int8 NULL,
+--                                            CONSTRAINT resale_certificate_pkey PRIMARY KEY (id),
+--                                            CONSTRAINT uk_3l0k3g864wnf6gphuwh1ox8n7 UNIQUE (account_id),
+--                                            CONSTRAINT uk_r9gqa125ujryth9mnhevh185o UNIQUE (photo_file_id),
+--                                            CONSTRAINT fkeq1tw9wkvgiiec6544skcfu9j FOREIGN KEY (account_id) REFERENCES public.account(account_id),
+--                                            CONSTRAINT fkwe0v8b66b2cg0597qbv69hgx FOREIGN KEY (photo_file_id) REFERENCES public.photo_file(id)
+-- );
+--
+--
+-- -- public.reset_password_model definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.reset_password_model;
+--
+-- CREATE TABLE public.reset_password_model (
+--                                              id bigserial NOT NULL,
+--                                              local_date_time timestamp(6) NULL,
+--                                              token_random varchar(255) NULL,
+--                                              user_id int8 NULL,
+--                                              CONSTRAINT reset_password_model_pkey PRIMARY KEY (id),
+--                                              CONSTRAINT fk7ua9287vfule7muj1drkhb1ec FOREIGN KEY (user_id) REFERENCES public.users(id)
+-- );
+--
+--
+-- -- public."role" definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public."role";
+--
+-- CREATE TABLE public."role" (
+--                                id bigserial NOT NULL,
+--                                created_at timestamp(6) NULL,
+--                                created_by varchar(255) NULL,
+--                                updated_at timestamp(6) NULL,
+--                                updated_by varchar(255) NULL,
+--                                "role" varchar(255) NULL,
+--                                user_id int8 NULL,
+--                                CONSTRAINT role_pkey PRIMARY KEY (id),
+--                                CONSTRAINT fkgg3583634e0ydkacyk8wbbm19 FOREIGN KEY (user_id) REFERENCES public.users(id)
+-- );
+--
+--
+-- -- public.sales_order definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.sales_order;
+--
+-- CREATE TABLE public.sales_order (
+--                                     id bigserial NOT NULL,
+--                                     created_at timestamp(6) NULL,
+--                                     created_by varchar(255) NULL,
+--                                     updated_at timestamp(6) NULL,
+--                                     updated_by varchar(255) NULL,
+--                                     order_date timestamp(6) NULL,
+--                                     status varchar(255) NULL,
+--                                     account_id int8 NULL,
+--                                     order_status varchar(255) NULL,
+--                                     discount_amount numeric(38, 2) NULL,
+--                                     final_amount numeric(38, 2) NULL,
+--                                     is_paid bool NULL,
+--                                     order_reference varchar(255) NULL,
+--                                     payment_method varchar(255) NULL,
+--                                     total_amount numeric(38, 2) NULL,
+--                                     CONSTRAINT sales_order_pkey PRIMARY KEY (id),
+--                                     CONSTRAINT fkt791s3n90vq5yxs2gogmsg1e FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.shipment definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.shipment;
+--
+-- CREATE TABLE public.shipment (
+--                                  id bigserial NOT NULL,
+--                                  created_at timestamp(6) NULL,
+--                                  created_by varchar(255) NULL,
+--                                  updated_at timestamp(6) NULL,
+--                                  updated_by varchar(255) NULL,
+--                                  carrier varchar(255) NULL,
+--                                  shipment_date timestamp(6) NULL,
+--                                  status varchar(255) NULL,
+--                                  tracking_number varchar(255) NULL,
+--                                  order_id int8 NULL,
+--                                  warehouse_id int8 NULL,
+--                                  CONSTRAINT shipment_pkey PRIMARY KEY (id),
+--                                  CONSTRAINT uk_p06cong2injx54ipykoegys3w UNIQUE (order_id),
+--                                  CONSTRAINT fka8tfn1m2knl64h9oq0xbdt4py FOREIGN KEY (order_id) REFERENCES public.sales_order(id),
+--                                  CONSTRAINT fko086vq2dhtvxyq3udcblrr2pp FOREIGN KEY (warehouse_id) REFERENCES public.warehouse(id)
+-- );
+--
+--
+-- -- public.shipping_address definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.shipping_address;
+--
+-- CREATE TABLE public.shipping_address (
+--                                          id bigserial NOT NULL,
+--                                          created_at timestamp(6) NULL,
+--                                          created_by varchar(255) NULL,
+--                                          updated_at timestamp(6) NULL,
+--                                          updated_by varchar(255) NULL,
+--                                          address_line1 varchar(255) NULL,
+--                                          address_line2 varchar(255) NULL,
+--                                          city varchar(255) NULL,
+--                                          state varchar(255) NULL,
+--                                          zip_code varchar(255) NULL,
+--                                          account_id int8 NULL,
+--                                          CONSTRAINT shipping_address_pkey PRIMARY KEY (id),
+--                                          CONSTRAINT uk_e5al3u0ixoj8iotjphexxv8r5 UNIQUE (account_id),
+--                                          CONSTRAINT fk4c1eq910pt015rxml1aaxj3m9 FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.state_pharmacy_licence definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.state_pharmacy_licence;
+--
+-- CREATE TABLE public.state_pharmacy_licence (
+--                                                id bigserial NOT NULL,
+--                                                account_id int8 NULL,
+--                                                photo_file_id int8 NULL,
+--                                                CONSTRAINT state_pharmacy_licence_pkey PRIMARY KEY (id),
+--                                                CONSTRAINT uk_jaaqj014p7vfis8fxwnoap6r1 UNIQUE (account_id),
+--                                                CONSTRAINT uk_rkcuvr3j1y72x59ybpt8xxyh2 UNIQUE (photo_file_id),
+--                                                CONSTRAINT fk83sbgebkg78qv2pav5qjedh09 FOREIGN KEY (account_id) REFERENCES public.account(account_id),
+--                                                CONSTRAINT fk9a4jixrnxmoctf031uj1bpb7f FOREIGN KEY (photo_file_id) REFERENCES public.photo_file(id)
+-- );
+--
+--
+-- -- public.sub_categories definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.sub_categories;
+--
+-- CREATE TABLE public.sub_categories (
+--                                        id bigserial NOT NULL,
+--                                        created_at timestamp(6) NULL,
+--                                        created_by varchar(255) NULL,
+--                                        updated_at timestamp(6) NULL,
+--                                        updated_by varchar(255) NULL,
+--                                        category_name varchar(255) NULL,
+--                                        category_id int8 NULL,
+--                                        CONSTRAINT sub_categories_pkey PRIMARY KEY (id),
+--                                        CONSTRAINT fkgnmq16mx8br8blna7yuwhcw9m FOREIGN KEY (category_id) REFERENCES public.category(id)
+-- );
+--
+--
+-- -- public.terms definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.terms;
+--
+-- CREATE TABLE public.terms (
+--                               term_id bigserial NOT NULL,
+--                               created_at timestamp(6) NULL,
+--                               created_by varchar(255) NULL,
+--                               updated_at timestamp(6) NULL,
+--                               updated_by varchar(255) NULL,
+--                               is_cach bool NOT NULL,
+--                               is_term30 bool NOT NULL,
+--                               is_term60 bool NOT NULL,
+--                               account_id int8 NULL,
+--                               CONSTRAINT terms_pkey PRIMARY KEY (term_id),
+--                               CONSTRAINT uk_r3xblsfgfe20yr7n1tpyri9c0 UNIQUE (account_id),
+--                               CONSTRAINT fk2s3o1x52clqedtgonl9rek6a0 FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.wallet definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.wallet;
+--
+-- CREATE TABLE public.wallet (
+--                                id bigserial NOT NULL,
+--                                balance float8 NOT NULL,
+--                                account_id int8 NULL,
+--                                CONSTRAINT uk_q29lp8vy75l04mpr87j5j62mf UNIQUE (account_id),
+--                                CONSTRAINT wallet_pkey PRIMARY KEY (id),
+--                                CONSTRAINT fk4q1fs3jihuicq5afy27cy2gk9 FOREIGN KEY (account_id) REFERENCES public.account(account_id)
+-- );
+--
+--
+-- -- public.batch definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.batch;
+--
+-- CREATE TABLE public.batch (
+--                               id bigserial NOT NULL,
+--                               created_at timestamp(6) NULL,
+--                               created_by varchar(255) NULL,
+--                               updated_at timestamp(6) NULL,
+--                               updated_by varchar(255) NULL,
+--                               expiry_date date NULL,
+--                               lot_number varchar(255) NULL,
+--                               packaging_info varchar(255) NULL,
+--                               warehouse_id int8 NULL,
+--                               preferred_supplier_id int8 NULL,
+--                               CONSTRAINT batch_pkey PRIMARY KEY (id),
+--                               CONSTRAINT fkb2rhjlw7tdsylgavbty7qasde FOREIGN KEY (warehouse_id) REFERENCES public.warehouse(id),
+--                               CONSTRAINT fkrht65cc1nyegfbjppfylxghsn FOREIGN KEY (preferred_supplier_id) REFERENCES public.preffered_supplier(id)
+-- );
+--
+--
+-- -- public.invoice definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.invoice;
+--
+-- CREATE TABLE public.invoice (
+--                                 id bigserial NOT NULL,
+--                                 created_at timestamp(6) NULL,
+--                                 created_by varchar(255) NULL,
+--                                 updated_at timestamp(6) NULL,
+--                                 updated_by varchar(255) NULL,
+--                                 due_amount numeric(38, 2) NULL,
+--                                 invoice_number varchar(255) NULL,
+--                                 is_paid bool NULL,
+--                                 issue_date timestamp(6) NULL,
+--                                 paid_amount numeric(38, 2) NULL,
+--                                 total_amount numeric(38, 2) NULL,
+--                                 order_id int8 NULL,
+--                                 CONSTRAINT invoice_pkey PRIMARY KEY (id),
+--                                 CONSTRAINT uk_gnfabg6rvhoc3c9o4deqb1hn4 UNIQUE (order_id),
+--                                 CONSTRAINT fkardym5p07xyq8nty4me19u7cw FOREIGN KEY (order_id) REFERENCES public.sales_order(id)
+-- );
+--
+--
+-- -- public.payment definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.payment;
+--
+-- CREATE TABLE public.payment (
+--                                 id bigserial NOT NULL,
+--                                 amount numeric(38, 2) NULL,
+--                                 payment_date timestamp(6) NULL,
+--                                 payment_status varchar(255) NULL,
+--                                 payment_type varchar(255) NULL,
+--                                 transaction_id varchar(255) NULL,
+--                                 order_id int8 NULL,
+--                                 CONSTRAINT payment_pkey PRIMARY KEY (id),
+--                                 CONSTRAINT uk_mf7n8wo2rwrxsd6f3t9ub2mep UNIQUE (order_id),
+--                                 CONSTRAINT fkkd9nkqsnxmdg9jinq89moecob FOREIGN KEY (order_id) REFERENCES public.sales_order(id)
+-- );
+--
+--
+-- -- public.products definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.products;
+--
+-- CREATE TABLE public.products (
+--                                  id bigserial NOT NULL,
+--                                  created_at timestamp(6) NULL,
+--                                  created_by varchar(255) NULL,
+--                                  updated_at timestamp(6) NULL,
+--                                  updated_by varchar(255) NULL,
+--                                  actual_price numeric(38, 2) NULL,
+--                                  additional_info varchar(255) NULL,
+--                                  barcode varchar(255) NULL,
+--                                  brand_generic varchar(255) NULL,
+--                                  brand_name varchar(255) NULL,
+--                                  dosage_form varchar(255) NULL,
+--                                  expiry_date date NULL,
+--                                  item_name varchar(255) NULL,
+--                                  location_in_warehouse varchar(255) NULL,
+--                                  lot_number varchar(255) NULL,
+--                                  ndc_code varchar(255) NULL,
+--                                  otc_prescription bool NULL,
+--                                  pack_size varchar(255) NULL,
+--                                  packaging_uom varchar(255) NULL,
+--                                  price_offer numeric(38, 2) NULL,
+--                                  reorder_level int4 NULL,
+--                                  stock_level int4 NULL,
+--                                  storage_condition varchar(255) NULL,
+--                                  strength varchar(255) NULL,
+--                                  unit_price numeric(38, 2) NULL,
+--                                  wholesale_uom varchar(255) NULL,
+--                                  category_id int8 NULL,
+--                                  dosage_id int8 NULL,
+--                                  photo_file_id int8 NULL,
+--                                  sub_categories_id int8 NULL,
+--                                  CONSTRAINT products_pkey PRIMARY KEY (id),
+--                                  CONSTRAINT uk_iljqgkfif6rudg64fvlxdf3w UNIQUE (photo_file_id),
+--                                  CONSTRAINT fk1cf90etcu98x1e6n9aks3tel3 FOREIGN KEY (category_id) REFERENCES public.category(id),
+--                                  CONSTRAINT fkdsruqfkvfuhxce8va4a8we5gg FOREIGN KEY (dosage_id) REFERENCES public.dosage(id),
+--                                  CONSTRAINT fkklfbf25x7jf9pg19jhojq5pg2 FOREIGN KEY (sub_categories_id) REFERENCES public.sub_categories(id),
+--                                  CONSTRAINT fkrqpic6quap6nv2jqfisk2qfww FOREIGN KEY (photo_file_id) REFERENCES public.photo_file(id)
+-- );
+--
+--
+-- -- public.product_batch definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.product_batch;
+--
+-- CREATE TABLE public.product_batch (
+--                                       id bigserial NOT NULL,
+--                                       created_at timestamp(6) NULL,
+--                                       created_by varchar(255) NULL,
+--                                       updated_at timestamp(6) NULL,
+--                                       updated_by varchar(255) NULL,
+--                                       package_barcode varchar(255) NULL,
+--                                       quantity int4 NULL,
+--                                       serial_number varchar(255) NULL,
+--                                       batch_id int8 NULL,
+--                                       product_id int8 NULL,
+--                                       gtin varchar(255) NULL,
+--                                       CONSTRAINT product_batch_pkey PRIMARY KEY (id),
+--                                       CONSTRAINT fkdqfql10namy9jjh4acy756gke FOREIGN KEY (batch_id) REFERENCES public.batch(id),
+--                                       CONSTRAINT fkq42ys803hvk2k0adc9hmqmbth FOREIGN KEY (product_id) REFERENCES public.products(id)
+-- );
+--
+--
+-- -- public.product_lifecycle_event definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.product_lifecycle_event;
+--
+-- CREATE TABLE public.product_lifecycle_event (
+--                                                 id bigserial NOT NULL,
+--                                                 created_at timestamp(6) NULL,
+--                                                 created_by varchar(255) NULL,
+--                                                 updated_at timestamp(6) NULL,
+--                                                 updated_by varchar(255) NULL,
+--                                                 event_timestamp timestamp(6) NULL,
+--                                                 event_type varchar(255) NULL,
+--                                                 performed_by varchar(255) NULL,
+--                                                 status varchar(255) NULL,
+--                                                 product_batch_id int8 NULL,
+--                                                 CONSTRAINT product_lifecycle_event_pkey PRIMARY KEY (id),
+--                                                 CONSTRAINT fk56lp8qxbi7uoh1v61r05wgqfs FOREIGN KEY (product_batch_id) REFERENCES public.product_batch(id)
+-- );
+--
+--
+-- -- public.product_manufacturer definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.product_manufacturer;
+--
+-- CREATE TABLE public.product_manufacturer (
+--                                              product_id int8 NOT NULL,
+--                                              manufacturer_id int8 NOT NULL,
+--                                              CONSTRAINT fkf5pcnyr76e9n6k6k7dpvjokt4 FOREIGN KEY (manufacturer_id) REFERENCES public.manufacturer(id),
+--                                              CONSTRAINT fknorvsmgbolgshuvknn9rn9fl7 FOREIGN KEY (product_id) REFERENCES public.products(id)
+-- );
+--
+--
+-- -- public.product_traceability definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.product_traceability;
+--
+-- CREATE TABLE public.product_traceability (
+--                                              id bigserial NOT NULL,
+--                                              created_at timestamp(6) NULL,
+--                                              created_by varchar(255) NULL,
+--                                              updated_at timestamp(6) NULL,
+--                                              updated_by varchar(255) NULL,
+--                                              event_date timestamp(6) NULL,
+--                                              event_type varchar(255) NULL,
+--                                              expiry_date date NULL,
+--                                              from_duns varchar(255) NULL,
+--                                              lot_number varchar(255) NULL,
+--                                              ndc_code varchar(255) NULL,
+--                                              quantity int4 NULL,
+--                                              to_duns varchar(255) NULL,
+--                                              batch_id int8 NULL,
+--                                              product_id int8 NULL,
+--                                              CONSTRAINT product_traceability_pkey PRIMARY KEY (id),
+--                                              CONSTRAINT fk6sr5rua0261w0nesus3pddm7u FOREIGN KEY (product_id) REFERENCES public.products(id),
+--                                              CONSTRAINT fkcn35qouu28fkorukjhmkf7vye FOREIGN KEY (batch_id) REFERENCES public.batch(id)
+-- );
+--
+--
+-- -- public.product_warehouse definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.product_warehouse;
+--
+-- CREATE TABLE public.product_warehouse (
+--                                           product_id int8 NOT NULL,
+--                                           warehouse_id int8 NOT NULL,
+--                                           CONSTRAINT fk8mm3bmktx4ipfnkk1r72d2qqf FOREIGN KEY (product_id) REFERENCES public.products(id),
+--                                           CONSTRAINT fkma5wwcpvatmrf7m725c451sbg FOREIGN KEY (warehouse_id) REFERENCES public.warehouse(id)
+-- );
+--
+--
+-- -- public.sale_order_item definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.sale_order_item;
+--
+-- CREATE TABLE public.sale_order_item (
+--                                         id bigserial NOT NULL,
+--                                         created_at timestamp(6) NULL,
+--                                         created_by varchar(255) NULL,
+--                                         updated_at timestamp(6) NULL,
+--                                         updated_by varchar(255) NULL,
+--                                         price numeric(38, 2) NULL,
+--                                         quantity int4 NULL,
+--                                         product_id int8 NULL,
+--                                         sales_order_id int8 NULL,
+--                                         serial_number varchar(255) NULL,
+--                                         total_price numeric(38, 2) NULL,
+--                                         unit_price numeric(38, 2) NULL,
+--                                         product_batch_id int8 NULL,
+--                                         CONSTRAINT sale_order_item_pkey PRIMARY KEY (id),
+--                                         CONSTRAINT fkefubw8j2jyrvkrvra4uu3wbo3 FOREIGN KEY (sales_order_id) REFERENCES public.sales_order(id),
+--                                         CONSTRAINT fkib1e9oyw5nfwtlqd6hrbbnxcm FOREIGN KEY (product_batch_id) REFERENCES public.product_batch(id),
+--                                         CONSTRAINT fkkfewmuakl3c5qqeu0kwoopq0o FOREIGN KEY (product_id) REFERENCES public.products(id)
+-- );
+--
+--
+-- -- public.transaction_statement definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.transaction_statement;
+--
+-- CREATE TABLE public.transaction_statement (
+--                                               id bigserial NOT NULL,
+--                                               created_at timestamp(6) NULL,
+--                                               created_by varchar(255) NULL,
+--                                               updated_at timestamp(6) NULL,
+--                                               updated_by varchar(255) NULL,
+--                                               authorized_trading_partner bool NULL,
+--                                               "comment" varchar(255) NULL,
+--                                               legal_possession bool NULL,
+--                                               received_underdscsa bool NULL,
+--                                               shipment_date timestamp(6) NULL,
+--                                               product_batch_id int8 NULL,
+--                                               CONSTRAINT transaction_statement_pkey PRIMARY KEY (id),
+--                                               CONSTRAINT fkl5cvgdgrjfrbnyb9r62syvy8m FOREIGN KEY (product_batch_id) REFERENCES public.product_batch(id)
+-- );
+--
+--
+-- -- public.inventory_transaction definition
+--
+-- -- Drop table
+--
+-- -- DROP TABLE public.inventory_transaction;
+--
+-- CREATE TABLE public.inventory_transaction (
+--                                               id bigserial NOT NULL,
+--                                               created_at timestamp(6) NULL,
+--                                               created_by varchar(255) NULL,
+--                                               updated_at timestamp(6) NULL,
+--                                               updated_by varchar(255) NULL,
+--                                               quantity int4 NULL,
+--                                               reference varchar(255) NULL,
+--                                               transaction_date timestamp(6) NULL,
+--                                               "type" varchar(255) NULL,
+--                                               product_batch_id int8 NULL,
+--                                               CONSTRAINT inventory_transaction_pkey PRIMARY KEY (id),
+--                                               CONSTRAINT fkh8nie0ca7yc2y881pwxgnv4xm FOREIGN KEY (product_batch_id) REFERENCES public.product_batch(id)
+-- );

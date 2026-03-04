@@ -1,0 +1,20 @@
+# Ignore build output
+target/
+
+# Ignore version control
+.git
+.gitignore
+
+# Ignore IDE files
+.idea
+*.iml
+.vscode
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+
+# Local env/config
+#.env
+#application-local.yml

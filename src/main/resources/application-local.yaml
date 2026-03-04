@@ -1,0 +1,117 @@
+server:
+  port: 8080
+spring:
+  config:
+    import: optional:file:.env.local[.properties]
+    activate:
+      on-profile: local
+  liquibase:
+    change-log: classpath:db/changelog/init-schema+1.sql
+  application:
+    name: antar
+  datasource:
+     url: jdbc:postgresql://localhost:5432/postgres
+     username: postgres
+     password: hr
+     driver-class-name: org.postgresql.Driver
+     hikari:
+       register-mbeans: true
+       pool-name: HikariPool
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        hbm2ddl.auto: update
+
+  kafka:
+    enabled: false
+    bootstrap-servers: antar_kafka:9092
+    consumer:
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: '*'
+      group-id: default-application-group
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: shehabemamsaeedsaid@gmail.com
+    password: "gikl wrcg vhzy fyna"
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          ssl:
+            trust: "*"
+
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 20MB
+      max-request-size: 20MB
+
+  cache:
+    type: redis
+  data:
+    rest:
+      base-path: "https://your-vrs-service.com/api/verify"
+      headers:
+        api-key: "YOUR_API_KEY"
+        client-id: "YOUR_CLIENT_ID"
+    elasticsearch:
+      client:
+        endpoints: localhost:9200
+      repositories:
+        enabled: true
+    redis:
+      repositories:
+        enabled: true
+      port: 6379
+      host: localhost
+      password: ""
+      timeout: 60000
+      lettuce:
+        pool:
+          max-active: 10
+          max-idle: 10
+          min-idle: 2
+  elasticsearch:
+    socket-keep-alive: true
+
+token-management:
+  key: xcowurihgf3849f2j652065689416@@$$%^#&*###)_#(#*&#^rfgdjibhreopbrtnoikomsgfindvngkehrgelocfnhirkcenjgrtekfinhbgrvdhvodb5016584
+  expDir: 1000h
+logging:
+  level:
+    rg:
+      hibernate:
+        SQL: DEBUG
+        type:
+          descriptor:
+            sql: TRACE
+
+kafka:
+  topic:
+    inventory: inventory.transaction
+    shipped: product-shipped-events-topic
+    received: product-received-events-topic
+    lifecycle: product-lifecycle-events-topic
+    vrs: vrs-topic
+    epcis: epcis-topic
+    order: order-topic
+    payment: payment-topic
+file:
+  storage:
+    strategy: LOCAL
+
+epcis:
+  company:
+    gln: 9876543210987

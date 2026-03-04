@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "properties": {
+      "product_id": {
+        "type": "long"
+      },
+      "product_name": {
+        "type": "keyword"
+      },
+      "quantity": {
+        "type": "integer"
+      },
+      "is_show": {
+        "type": "boolean"
+      }
+    }
+  }
+}
